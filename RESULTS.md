@@ -4,9 +4,9 @@ Each row is a separate fake $1,000 account. Same rules on every market; 0.5R tar
 
 | Market | Filter | Closed trades | Wins | P/L $ | Balance $ | Today |
 |---|---|---|---|---|---|---|
-| MNQ | 0 none | 17 | 12 | 231.75 | 1,231.75 | Original: long 2.742e+04, stop 2.737e+04, target 2.744e+04: closed (target) $42.75 |
+| MNQ | 0 none | 17 | 12 | 232.00 | 1,232.00 | Original: long 2.742e+04, stop 2.737e+04, target 2.744e+04: closed (target) $43.00 |
 | MNQ | 2 range/ATR | 13 | 10 | 306.25 | 1,306.25 | no trade yet |
-| MES | 0 none | 28 | 17 | -270.75 | 729.25 | Original: long 7229, stop 7224, target 7231: closed (stop) $-29.00 |
+| MES | 0 none | 28 | 18 | -232.62 | 767.38 | Original: long 7229, stop 7224, target 7231: closed (target) $9.12 |
 | MES | 2 range/ATR | 19 | 9 | -329.12 | 670.88 | no trade yet |
 | MYM | 0 none | 28 | 19 | -89.00 | 911.00 | Original: long 4.932e+04, stop 4.929e+04, target 4.933e+04: closed (stop) $-16.00 |
 | MYM | 2 range/ATR | 19 | 12 | -102.50 | 897.50 | no trade yet |
@@ -37,20 +37,20 @@ Each row is a separate fake $1,000 account. Same rules on every market; 0.5R tar
 | LT_BRENT | 0 none | 119 | 78 | -82.75 | 917.25 | Original: short 87.32, stop 87.55, target 87.25: closed (target) $2.53; London: short 86.98, stop 87.45, target 86.79: closed (target) $6.69; NY: long 88.17, stop 87.86, target 88.28: closed (target) $3.87 |
 | LT_BRENT | 2 range/ATR | 92 | 66 | -47.09 | 952.91 | Original: short 87.32, stop 87.55, target 87.25: closed (target) $2.53; London: short 86.98, stop 87.45, target 86.79: closed (target) $6.69; NY: long 88.17, stop 87.86, target 88.28: closed (target) $3.87 |
 
-**Total P/L across all accounts: $-2,280.80**
+**Total P/L across all accounts: $-2,242.42**
 
 ## Recent trades
 
 | Date | Market | Filter | Session | Side | Size | Entry | Stop | Target | Exit | Result | P/L $ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | MNQ | 0 | Original | long | 1 | 2.742e+04 | 2.737e+04 | 2.744e+04 | 2.744e+04 | target | 42.75 |
+| 2026-12-18 | MNQ | 0 | Original | long | 1 | 2.742e+04 | 2.737e+04 | 2.744e+04 | 2.744e+04 | target | 43.00 |
 | 2026-12-18 | GOLD | 2 | Original | long | 0.816 | 3677 | 3672 | 3678 | 3671 | stop | -10.02 |
 | 2026-12-18 | GOLD | 2 | London | short | 0.8179 | 3667 | 3675 | 3664 | 3664 | target | -2.97 |
 | 2026-12-18 | GOLD | 2 | NY | short | 0.8263 | 3630 | 3644 | 3623 | 3645 | stop | -18.18 |
 | 2026-12-18 | GOLD | 0 | Original | long | 0.816 | 3677 | 3672 | 3678 | 3671 | stop | -10.02 |
 | 2026-12-18 | GOLD | 0 | London | short | 0.8179 | 3667 | 3675 | 3664 | 3664 | target | -2.97 |
 | 2026-12-18 | GOLD | 0 | NY | short | 0.8263 | 3630 | 3644 | 3623 | 3645 | stop | -18.18 |
-| 2026-12-18 | MES | 0 | Original | long | 1 | 7229 | 7224 | 7231 | 7224 | stop | -29.00 |
+| 2026-12-18 | MES | 0 | Original | long | 1 | 7229 | 7224 | 7231 | 7231 | target | 9.12 |
 | 2026-12-18 | SP500 | 0 | Original | long | 0.419 | 7161 | 7155 | 7162 | 7162 | target | -0.26 |
 | 2026-12-18 | SP500 | 0 | London | long | 0.4185 | 7169 | 7159 | 7172 | 7172 | target | 0.72 |
 | 2026-12-18 | SP500 | 0 | NY | long | 0.4157 | 7217 | 7175 | 7236 | 7236 | target | 7.34 |
