@@ -4,8 +4,8 @@ Each row is a separate fake $1,000 account. Same rules on every market; 0.5R tar
 
 | Market | Filter | Closed trades | Wins | P/L $ | Balance $ | Today |
 |---|---|---|---|---|---|---|
-| MNQ | 0 none | 20 | 15 | 351.00 | 1,351.00 | Original: short 2.767e+04, stop 2.77e+04, target 2.766e+04: closed (target) $26.75 |
-| MNQ | 2 range/ATR | 15 | 12 | 398.75 | 1,398.75 | no trade yet |
+| MNQ | 0 none | 20 | 15 | 358.50 | 1,358.50 | Original: short 2.767e+04, stop 2.77e+04, target 2.765e+04: closed (target) $34.00 |
+| MNQ | 2 range/ATR | 15 | 12 | 399.00 | 1,399.00 | no trade yet |
 | MES | 0 none | 31 | 20 | -241.50 | 758.50 | Original: short 7364, stop 7370, target 7362: closed (target) $9.12 |
 | MES | 2 range/ATR | 19 | 9 | -329.12 | 670.88 | no trade yet |
 | MYM | 0 none | 31 | 22 | -73.75 | 926.25 | Original: long 5.017e+04, stop 5.015e+04, target 5.018e+04: closed (target) $4.50 |
@@ -14,94 +14,94 @@ Each row is a separate fake $1,000 account. Same rules on every market; 0.5R tar
 | M2K | 2 range/ATR | 14 | 10 | 3.25 | 1,003.25 | no trade yet |
 | MCL | 0 none | 31 | 20 | -31.50 | 968.50 | Original: short 83.66, stop 83.84, target 83.58: closed (target) $6.00 |
 | MCL | 2 range/ATR | 27 | 19 | 18.00 | 1,018.00 | Original: short 83.66, stop 83.84, target 83.58: closed (target) $6.00 |
-| MGC | 0 none | 24 | 19 | 406.50 | 1,406.50 | no trade yet |
-| MGC | 2 range/ATR | 24 | 19 | 406.50 | 1,406.50 | no trade yet |
-| XYZ100 | 0 none | 129 | 87 | -134.15 | 865.85 | Original: short 2.736e+04, stop 2.74e+04, target 2.736e+04: closed (target) $0.34 |
-| XYZ100 | 2 range/ATR | 104 | 72 | -108.65 | 891.35 | Original: short 2.736e+04, stop 2.74e+04, target 2.736e+04: closed (target) $0.34 |
-| SP500 | 0 none | 129 | 78 | -195.57 | 804.43 | Original: short 7292, stop 7298, target 7291: closed (stop) $-3.63 |
-| SP500 | 2 range/ATR | 97 | 63 | -155.18 | 844.82 | no trade yet |
-| GOLD | 0 none | 129 | 24 | -779.39 | 220.61 | Original: short 3591, stop 3598, target 3589: closed (stop) $-11.45 |
-| GOLD | 2 range/ATR | 119 | 18 | -762.90 | 237.10 | Original: short 3591, stop 3598, target 3589: closed (stop) $-11.45 |
-| WTIOIL | 0 none | 128 | 93 | 16.61 | 1,016.61 | Original: short 83.65, stop 83.83, target 83.59: closed (target) $1.73 |
-| WTIOIL | 2 range/ATR | 107 | 78 | -2.10 | 997.90 | Original: short 83.65, stop 83.83, target 83.59: closed (target) $1.73 |
-| BRENTOIL | 0 none | 129 | 91 | -18.99 | 981.01 | Original: short 90.42, stop 90.61, target 90.35: closed (target) $1.68 |
-| BRENTOIL | 2 range/ATR | 108 | 81 | 46.49 | 1,046.49 | Original: short 90.42, stop 90.61, target 90.35: closed (target) $1.68 |
-| LT_US100 | 0 none | 129 | 85 | -108.34 | 891.66 | Original: short 2.735e+04, stop 2.739e+04, target 2.735e+04: closed (target) $0.63 |
-| LT_US100 | 2 range/ATR | 103 | 69 | -86.74 | 913.26 | Original: short 2.735e+04, stop 2.739e+04, target 2.735e+04: closed (target) $0.63 |
-| LT_US500 | 0 none | 129 | 71 | -194.34 | 805.66 | Original: short 7292, stop 7298, target 7293: closed (target) $-0.26 |
-| LT_US500 | 2 range/ATR | 96 | 59 | -181.30 | 818.70 | no trade yet |
-| LT_XAU | 0 none | 128 | 87 | -133.35 | 866.65 | no trade yet |
-| LT_XAU | 2 range/ATR | 116 | 79 | -129.89 | 870.11 | no trade yet |
-| LT_WTI | 0 none | 128 | 95 | 81.01 | 1,081.01 | Original: short 83.61, stop 83.8, target 83.56: closed (target) $1.95 |
-| LT_WTI | 2 range/ATR | 106 | 80 | 64.93 | 1,064.93 | Original: short 83.61, stop 83.8, target 83.56: closed (target) $1.95 |
-| LT_BRENT | 0 none | 129 | 84 | -96.55 | 903.45 | Original: short 90.4, stop 90.55, target 90.37: closed (target) $1.09 |
-| LT_BRENT | 2 range/ATR | 97 | 69 | -55.48 | 944.52 | no trade yet |
+| MGC | 0 none | 25 | 20 | 441.50 | 1,441.50 | Original: long 3611, stop 3604, target 3615: closed (target) $35.00 |
+| MGC | 2 range/ATR | 25 | 20 | 441.50 | 1,441.50 | Original: long 3611, stop 3604, target 3615: closed (target) $35.00 |
+| XYZ100 | 0 none | 130 | 87 | -135.01 | 864.99 | Original: short 2.736e+04, stop 2.74e+04, target 2.736e+04: closed (target) $0.34; London: short 2.75e+04, stop 2.756e+04, target 2.747e+04: closed (time) $-0.87; NY: long 2.768e+04, stop 2.74e+04, target 2.781e+04: open |
+| XYZ100 | 2 range/ATR | 105 | 72 | -109.51 | 890.49 | Original: short 2.736e+04, stop 2.74e+04, target 2.736e+04: closed (target) $0.34; London: short 2.75e+04, stop 2.756e+04, target 2.747e+04: closed (time) $-0.87 |
+| SP500 | 0 none | 130 | 78 | -200.96 | 799.04 | Original: short 7292, stop 7298, target 7291: closed (stop) $-3.63; London: short 7312, stop 7323, target 7309: closed (stop) $-5.39 |
+| SP500 | 2 range/ATR | 98 | 63 | -160.57 | 839.43 | London: short 7312, stop 7323, target 7309: closed (stop) $-5.39 |
+| GOLD | 0 none | 130 | 24 | -790.32 | 209.68 | Original: short 3591, stop 3598, target 3589: closed (stop) $-11.45; London: short 3604, stop 3610, target 3602: closed (stop) $-10.93; NY: short 3577, stop 3594, target 3569: open |
+| GOLD | 2 range/ATR | 120 | 18 | -773.83 | 226.17 | Original: short 3591, stop 3598, target 3589: closed (stop) $-11.45; London: short 3604, stop 3610, target 3602: closed (stop) $-10.93; NY: short 3577, stop 3594, target 3569: open |
+| WTIOIL | 0 none | 130 | 95 | 25.76 | 1,025.76 | Original: short 83.65, stop 83.83, target 83.59: closed (target) $1.73; London: long 82.92, stop 82.67, target 83.02: closed (target) $2.98; NY: short 81.08, stop 81.49, target 80.9: closed (target) $6.17 |
+| WTIOIL | 2 range/ATR | 109 | 80 | 7.05 | 1,007.05 | Original: short 83.65, stop 83.83, target 83.59: closed (target) $1.73; London: long 82.92, stop 82.67, target 83.02: closed (target) $2.98; NY: short 81.08, stop 81.49, target 80.9: closed (target) $6.17 |
+| BRENTOIL | 0 none | 131 | 93 | -10.96 | 989.04 | Original: short 90.42, stop 90.61, target 90.35: closed (target) $1.68; London: long 89.66, stop 89.34, target 89.8: closed (target) $4.03; NY: short 88.08, stop 88.4, target 87.95: closed (target) $4.00 |
+| BRENTOIL | 2 range/ATR | 110 | 83 | 54.52 | 1,054.52 | Original: short 90.42, stop 90.61, target 90.35: closed (target) $1.68; London: long 89.66, stop 89.34, target 89.8: closed (target) $4.03; NY: short 88.08, stop 88.4, target 87.95: closed (target) $4.00 |
+| LT_US100 | 0 none | 130 | 85 | -109.59 | 890.41 | Original: short 2.735e+04, stop 2.739e+04, target 2.735e+04: closed (target) $0.63; London: short 2.749e+04, stop 2.755e+04, target 2.746e+04: closed (time) $-1.25; NY: long 2.767e+04, stop 2.739e+04, target 2.78e+04: open |
+| LT_US100 | 2 range/ATR | 104 | 69 | -88.00 | 912.00 | Original: short 2.735e+04, stop 2.739e+04, target 2.735e+04: closed (target) $0.63; London: short 2.749e+04, stop 2.755e+04, target 2.746e+04: closed (time) $-1.25 |
+| LT_US500 | 0 none | 130 | 71 | -199.63 | 800.37 | Original: short 7292, stop 7298, target 7293: closed (target) $-0.26; London: short 7310, stop 7320, target 7307: closed (stop) $-5.29 |
+| LT_US500 | 2 range/ATR | 97 | 59 | -186.58 | 813.42 | London: short 7310, stop 7320, target 7307: closed (stop) $-5.29 |
+| LT_XAU | 0 none | 130 | 88 | -138.16 | 861.84 | Original: long 3600, stop 3592, target 3603: closed (target) $2.18; London: short 3605, stop 3612, target 3603: closed (stop) $-6.99; NY: short 3575, stop 3595, target 3567: open |
+| LT_XAU | 2 range/ATR | 118 | 80 | -134.69 | 865.31 | Original: long 3600, stop 3592, target 3603: closed (target) $2.18; London: short 3605, stop 3612, target 3603: closed (stop) $-6.99; NY: short 3575, stop 3595, target 3567: open |
+| LT_WTI | 0 none | 130 | 97 | 91.04 | 1,091.04 | Original: short 83.61, stop 83.8, target 83.56: closed (target) $1.95; London: long 82.9, stop 82.61, target 83: closed (target) $3.75; NY: short 81.04, stop 81.45, target 80.87: closed (target) $6.28 |
+| LT_WTI | 2 range/ATR | 108 | 82 | 74.96 | 1,074.96 | Original: short 83.61, stop 83.8, target 83.56: closed (target) $1.95; London: long 82.9, stop 82.61, target 83: closed (target) $3.75; NY: short 81.04, stop 81.45, target 80.87: closed (target) $6.28 |
+| LT_BRENT | 0 none | 130 | 85 | -92.43 | 907.57 | Original: short 90.4, stop 90.55, target 90.37: closed (target) $1.09; London: long 89.66, stop 89.33, target 89.78: closed (target) $4.12; NY: short 87.98, stop 88.35, target 87.84: open |
+| LT_BRENT | 2 range/ATR | 98 | 70 | -51.36 | 948.64 | London: long 89.66, stop 89.33, target 89.78: closed (target) $4.12; NY: short 87.98, stop 88.35, target 87.84: open |
 
-**Total P/L across all accounts: $-2,149.24**
+**Total P/L across all accounts: $-2,065.89**
 
 ## Recent trades
 
 | Date | Market | Filter | Session | Side | Size | Entry | Stop | Target | Exit | Result | P/L $ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | LT_BRENT | 0 | Original | short | 33.1748 | 90.4 | 90.55 | 90.37 | 90.37 | target | 1.09 |
-| 2026-12-23 | XYZ100 | 2 | Original | short | 0.1096 | 2.736e+04 | 2.74e+04 | 2.736e+04 | 2.736e+04 | target | 0.34 |
-| 2026-12-23 | LT_US100 | 2 | Original | short | 0.1096 | 2.735e+04 | 2.739e+04 | 2.735e+04 | 2.735e+04 | target | 0.63 |
-| 2026-12-23 | BRENTOIL | 2 | Original | short | 33.1715 | 90.42 | 90.61 | 90.35 | 90.35 | target | 1.68 |
+| 2026-12-23 | MNQ | 0 | Original | short | 1 | 2.767e+04 | 2.77e+04 | 2.765e+04 | 2.765e+04 | target | 34.00 |
 | 2026-12-23 | GOLD | 2 | Original | short | 0.8352 | 3591 | 3598 | 3589 | 3598 | stop | -11.45 |
-| 2026-12-23 | LT_US100 | 0 | Original | short | 0.1096 | 2.735e+04 | 2.739e+04 | 2.735e+04 | 2.735e+04 | target | 0.63 |
-| 2026-12-23 | XYZ100 | 0 | Original | short | 0.1096 | 2.736e+04 | 2.74e+04 | 2.736e+04 | 2.736e+04 | target | 0.34 |
-| 2026-12-23 | LT_WTI | 0 | Original | short | 35.8684 | 83.61 | 83.8 | 83.56 | 83.56 | target | 1.95 |
-| 2026-12-23 | BRENTOIL | 0 | Original | short | 33.1715 | 90.42 | 90.61 | 90.35 | 90.35 | target | 1.68 |
-| 2026-12-23 | WTIOIL | 2 | Original | short | 35.8551 | 83.65 | 83.83 | 83.59 | 83.59 | target | 1.73 |
-| 2026-12-23 | SP500 | 0 | Original | short | 0.4113 | 7292 | 7298 | 7291 | 7300 | stop | -3.63 |
-| 2026-12-23 | MCL | 0 | Original | short | 1 | 83.66 | 83.84 | 83.58 | 83.58 | target | 6.00 |
-| 2026-12-23 | MES | 0 | Original | short | 1 | 7364 | 7370 | 7362 | 7362 | target | 9.12 |
-| 2026-12-23 | MCL | 2 | Original | short | 1 | 83.66 | 83.84 | 83.58 | 83.58 | target | 6.00 |
-| 2026-12-23 | MNQ | 0 | Original | short | 1 | 2.767e+04 | 2.77e+04 | 2.766e+04 | 2.766e+04 | target | 26.75 |
-| 2026-12-23 | LT_WTI | 2 | Original | short | 35.8684 | 83.61 | 83.8 | 83.56 | 83.56 | target | 1.95 |
-| 2026-12-23 | WTIOIL | 0 | Original | short | 35.8551 | 83.65 | 83.83 | 83.59 | 83.59 | target | 1.73 |
-| 2026-12-23 | LT_US500 | 0 | Original | short | 0.4112 | 7292 | 7298 | 7293 | 7293 | target | -0.26 |
+| 2026-12-23 | GOLD | 2 | London | short | 0.8321 | 3604 | 3610 | 3602 | 3611 | stop | -10.93 |
+| 2026-12-23 | GOLD | 2 | NY | short | 0.8385 | 3577 | 3594 | 3569 | open | open |  |
 | 2026-12-23 | GOLD | 0 | Original | short | 0.8352 | 3591 | 3598 | 3589 | 3598 | stop | -11.45 |
+| 2026-12-23 | GOLD | 0 | London | short | 0.8321 | 3604 | 3610 | 3602 | 3611 | stop | -10.93 |
+| 2026-12-23 | GOLD | 0 | NY | short | 0.8385 | 3577 | 3594 | 3569 | open | open |  |
+| 2026-12-23 | MES | 0 | Original | short | 1 | 7364 | 7370 | 7362 | 7362 | target | 9.12 |
+| 2026-12-23 | SP500 | 0 | Original | short | 0.4113 | 7292 | 7298 | 7291 | 7300 | stop | -3.63 |
+| 2026-12-23 | SP500 | 0 | London | short | 0.4101 | 7312 | 7323 | 7309 | 7324 | stop | -5.39 |
+| 2026-12-23 | LT_WTI | 2 | Original | short | 35.8684 | 83.61 | 83.8 | 83.56 | 83.56 | target | 1.95 |
+| 2026-12-23 | LT_WTI | 2 | London | long | 36.2008 | 82.9 | 82.61 | 83 | 83 | target | 3.75 |
+| 2026-12-23 | LT_WTI | 2 | NY | short | 37.0064 | 81.04 | 81.45 | 80.87 | 80.87 | target | 6.28 |
+| 2026-12-23 | MCL | 0 | Original | short | 1 | 83.66 | 83.84 | 83.58 | 83.58 | target | 6.00 |
+| 2026-12-23 | XYZ100 | 2 | Original | short | 0.1096 | 2.736e+04 | 2.74e+04 | 2.736e+04 | 2.736e+04 | target | 0.34 |
+| 2026-12-23 | XYZ100 | 2 | London | short | 0.109 | 2.75e+04 | 2.756e+04 | 2.747e+04 | 2.75e+04 | time | -0.87 |
+| 2026-12-23 | LT_XAU | 2 | Original | long | 0.8334 | 3600 | 3592 | 3603 | 3603 | target | 2.18 |
+| 2026-12-23 | LT_XAU | 2 | London | short | 0.8319 | 3605 | 3612 | 3603 | 3613 | stop | -6.99 |
+| 2026-12-23 | LT_XAU | 2 | NY | short | 0.8388 | 3575 | 3595 | 3567 | open | open |  |
+| 2026-12-23 | WTIOIL | 2 | Original | short | 35.8551 | 83.65 | 83.83 | 83.59 | 83.59 | target | 1.73 |
+| 2026-12-23 | WTIOIL | 2 | London | long | 36.1873 | 82.92 | 82.67 | 83.02 | 83.02 | target | 2.98 |
+| 2026-12-23 | WTIOIL | 2 | NY | short | 36.9945 | 81.08 | 81.49 | 80.9 | 80.9 | target | 6.17 |
+| 2026-12-23 | BRENTOIL | 0 | Original | short | 33.1715 | 90.42 | 90.61 | 90.35 | 90.35 | target | 1.68 |
+| 2026-12-23 | BRENTOIL | 0 | London | long | 33.4653 | 89.66 | 89.34 | 89.8 | 89.8 | target | 4.03 |
+| 2026-12-23 | BRENTOIL | 0 | NY | short | 34.0529 | 88.08 | 88.4 | 87.95 | 87.95 | target | 4.00 |
 | 2026-12-23 | M2K | 0 | Original | short | 1 | 2691 | 2692 | 2691 | 2691 | target | -0.25 |
+| 2026-12-23 | BRENTOIL | 2 | Original | short | 33.1715 | 90.42 | 90.61 | 90.35 | 90.35 | target | 1.68 |
+| 2026-12-23 | BRENTOIL | 2 | London | long | 33.4653 | 89.66 | 89.34 | 89.8 | 89.8 | target | 4.03 |
+| 2026-12-23 | BRENTOIL | 2 | NY | short | 34.0529 | 88.08 | 88.4 | 87.95 | 87.95 | target | 4.00 |
+| 2026-12-23 | MGC | 2 | Original | long | 1 | 3611 | 3604 | 3615 | 3615 | target | 35.00 |
+| 2026-12-23 | LT_US500 | 2 | London | short | 0.4103 | 7310 | 7320 | 7307 | 7322 | stop | -5.29 |
+| 2026-12-23 | MCL | 2 | Original | short | 1 | 83.66 | 83.84 | 83.58 | 83.58 | target | 6.00 |
+| 2026-12-23 | XYZ100 | 0 | Original | short | 0.1096 | 2.736e+04 | 2.74e+04 | 2.736e+04 | 2.736e+04 | target | 0.34 |
+| 2026-12-23 | XYZ100 | 0 | London | short | 0.109 | 2.75e+04 | 2.756e+04 | 2.747e+04 | 2.75e+04 | time | -0.87 |
+| 2026-12-23 | XYZ100 | 0 | NY | long | 0.0727 | 2.768e+04 | 2.74e+04 | 2.781e+04 | open | open |  |
+| 2026-12-23 | SP500 | 2 | London | short | 0.4101 | 7312 | 7323 | 7309 | 7324 | stop | -5.39 |
+| 2026-12-23 | LT_US500 | 0 | Original | short | 0.4112 | 7292 | 7298 | 7293 | 7293 | target | -0.26 |
+| 2026-12-23 | LT_US500 | 0 | London | short | 0.4103 | 7310 | 7320 | 7307 | 7322 | stop | -5.29 |
+| 2026-12-23 | LT_XAU | 0 | Original | long | 0.8334 | 3600 | 3592 | 3603 | 3603 | target | 2.18 |
+| 2026-12-23 | LT_XAU | 0 | London | short | 0.8319 | 3605 | 3612 | 3603 | 3613 | stop | -6.99 |
+| 2026-12-23 | LT_XAU | 0 | NY | short | 0.8388 | 3575 | 3595 | 3567 | open | open |  |
+| 2026-12-23 | LT_US100 | 2 | Original | short | 0.1096 | 2.735e+04 | 2.739e+04 | 2.735e+04 | 2.735e+04 | target | 0.63 |
+| 2026-12-23 | LT_US100 | 2 | London | short | 0.1091 | 2.749e+04 | 2.755e+04 | 2.746e+04 | 2.75e+04 | time | -1.25 |
+| 2026-12-23 | LT_BRENT | 2 | London | long | 33.4709 | 89.66 | 89.33 | 89.78 | 89.78 | target | 4.12 |
+| 2026-12-23 | LT_BRENT | 2 | NY | short | 34.087 | 87.98 | 88.35 | 87.84 | open | open |  |
 | 2026-12-23 | MYM | 0 | Original | long | 1 | 5.017e+04 | 5.015e+04 | 5.018e+04 | 5.018e+04 | target | 4.50 |
-| 2026-12-22 | MGC | 2 | Original | short | 1 | 3619 | 3629 | 3615 | 3615 | target | 44.00 |
-| 2026-12-22 | MNQ | 2 | Original | short | 1 | 2.8e+04 | 2.805e+04 | 2.797e+04 | 2.797e+04 | target | 50.50 |
-| 2026-12-22 | LT_BRENT | 0 | Asia | long | 32.8299 | 91.41 | 91.3 | 91.42 | 91.27 | stop | -4.43 |
-| 2026-12-22 | LT_BRENT | 0 | Original | long | 33.9712 | 88.34 | 88.23 | 88.35 | 88.2 | stop | -4.52 |
-| 2026-12-22 | LT_BRENT | 0 | London | long | 33.8753 | 88.59 | 88.31 | 88.69 | 88.69 | target | 3.33 |
-| 2026-12-22 | LT_BRENT | 0 | NY | long | 32.9308 | 91.13 | 90.61 | 91.34 | 91.34 | target | 7.17 |
-| 2026-12-22 | LT_XAU | 0 | Asia | short | 0.8323 | 3603 | 3609 | 3602 | 3602 | target | 1.07 |
-| 2026-12-22 | LT_XAU | 0 | Original | short | 0.8321 | 3604 | 3614 | 3600 | 3600 | target | 2.99 |
-| 2026-12-22 | LT_XAU | 0 | London | long | 0.8331 | 3602 | 3591 | 3606 | 3606 | target | 3.08 |
-| 2026-12-22 | LT_XAU | 0 | NY | long | 0.8299 | 3616 | 3593 | 3625 | 3592 | stop | -19.56 |
-| 2026-12-22 | XYZ100 | 2 | Asia | short | 0.1089 | 2.752e+04 | 2.761e+04 | 2.748e+04 | 2.748e+04 | target | 3.71 |
-| 2026-12-22 | XYZ100 | 2 | Original | short | 0.1083 | 2.769e+04 | 2.774e+04 | 2.767e+04 | 2.767e+04 | target | 1.57 |
-| 2026-12-22 | XYZ100 | 2 | London | short | 0.1087 | 2.758e+04 | 2.763e+04 | 2.757e+04 | 2.764e+04 | stop | -6.41 |
-| 2026-12-22 | XYZ100 | 2 | NY | short | 0.1094 | 2.739e+04 | 2.755e+04 | 2.732e+04 | 2.732e+04 | target | 7.29 |
-| 2026-12-22 | LT_US100 | 2 | Asia | short | 0.109 | 2.75e+04 | 2.76e+04 | 2.747e+04 | 2.747e+04 | target | 4.11 |
-| 2026-12-22 | LT_US100 | 2 | Original | short | 0.1083 | 2.768e+04 | 2.774e+04 | 2.767e+04 | 2.767e+04 | target | 1.81 |
-| 2026-12-22 | LT_US100 | 2 | London | long | 0.1085 | 2.765e+04 | 2.759e+04 | 2.767e+04 | 2.758e+04 | stop | -7.66 |
-| 2026-12-22 | LT_US100 | 2 | NY | short | 0.1094 | 2.739e+04 | 2.755e+04 | 2.732e+04 | 2.732e+04 | target | 7.42 |
-| 2026-12-22 | BRENTOIL | 2 | Asia | long | 32.827 | 91.41 | 91.3 | 91.43 | 91.43 | target | 0.35 |
-| 2026-12-22 | BRENTOIL | 2 | Original | long | 33.9029 | 88.51 | 88.19 | 88.64 | 88.64 | target | 3.88 |
-| 2026-12-22 | BRENTOIL | 2 | London | long | 33.86 | 88.62 | 88.27 | 88.76 | 88.76 | target | 4.43 |
-| 2026-12-22 | BRENTOIL | 2 | NY | long | 32.9496 | 91.07 | 90.6 | 91.27 | 91.27 | target | 6.24 |
-| 2026-12-22 | SP500 | 2 | Asia | short | 0.4101 | 7313 | 7328 | 7308 | 7308 | target | 1.59 |
-| 2026-12-22 | SP500 | 2 | London | short | 0.41 | 7315 | 7330 | 7309 | 7319 | time | -2.27 |
-| 2026-12-22 | SP500 | 2 | NY | short | 0.411 | 7296 | 7318 | 7288 | 7288 | target | 3.07 |
-| 2026-12-22 | GOLD | 2 | Asia | short | 0.8325 | 3603 | 3608 | 3602 | 3602 | target | -4.29 |
-| 2026-12-22 | GOLD | 2 | Original | short | 0.8323 | 3603 | 3613 | 3600 | 3600 | target | -2.33 |
-| 2026-12-22 | GOLD | 2 | London | long | 0.8331 | 3601 | 3592 | 3605 | 3591 | stop | -14.01 |
-| 2026-12-22 | GOLD | 2 | NY | long | 0.83 | 3615 | 3594 | 3624 | 3593 | stop | -23.68 |
-| 2026-12-22 | LT_US100 | 0 | Asia | short | 0.109 | 2.75e+04 | 2.76e+04 | 2.747e+04 | 2.747e+04 | target | 4.11 |
-| 2026-12-22 | LT_US100 | 0 | Original | short | 0.1083 | 2.768e+04 | 2.774e+04 | 2.767e+04 | 2.767e+04 | target | 1.81 |
-| 2026-12-22 | LT_US100 | 0 | London | long | 0.1085 | 2.765e+04 | 2.759e+04 | 2.767e+04 | 2.758e+04 | stop | -7.66 |
-| 2026-12-22 | LT_US100 | 0 | NY | short | 0.1094 | 2.739e+04 | 2.755e+04 | 2.732e+04 | 2.732e+04 | target | 7.42 |
-| 2026-12-22 | LT_XAU | 2 | Asia | short | 0.8323 | 3603 | 3609 | 3602 | 3602 | target | 1.07 |
-| 2026-12-22 | LT_XAU | 2 | Original | short | 0.8321 | 3604 | 3614 | 3600 | 3600 | target | 2.99 |
-| 2026-12-22 | LT_XAU | 2 | London | long | 0.8331 | 3602 | 3591 | 3606 | 3606 | target | 3.08 |
-| 2026-12-22 | LT_XAU | 2 | NY | long | 0.8299 | 3616 | 3593 | 3625 | 3592 | stop | -19.56 |
-| 2026-12-22 | MGC | 0 | Original | short | 1 | 3619 | 3629 | 3615 | 3615 | target | 44.00 |
-| 2026-12-22 | XYZ100 | 0 | Asia | short | 0.1089 | 2.752e+04 | 2.761e+04 | 2.748e+04 | 2.748e+04 | target | 3.71 |
+| 2026-12-23 | WTIOIL | 0 | Original | short | 35.8551 | 83.65 | 83.83 | 83.59 | 83.59 | target | 1.73 |
+| 2026-12-23 | WTIOIL | 0 | London | long | 36.1873 | 82.92 | 82.67 | 83.02 | 83.02 | target | 2.98 |
+| 2026-12-23 | WTIOIL | 0 | NY | short | 36.9945 | 81.08 | 81.49 | 80.9 | 80.9 | target | 6.17 |
+| 2026-12-23 | MGC | 0 | Original | long | 1 | 3611 | 3604 | 3615 | 3615 | target | 35.00 |
+| 2026-12-23 | LT_US100 | 0 | Original | short | 0.1096 | 2.735e+04 | 2.739e+04 | 2.735e+04 | 2.735e+04 | target | 0.63 |
+| 2026-12-23 | LT_US100 | 0 | London | short | 0.1091 | 2.749e+04 | 2.755e+04 | 2.746e+04 | 2.75e+04 | time | -1.25 |
+| 2026-12-23 | LT_US100 | 0 | NY | long | 0.0729 | 2.767e+04 | 2.739e+04 | 2.78e+04 | open | open |  |
+| 2026-12-23 | LT_WTI | 0 | Original | short | 35.8684 | 83.61 | 83.8 | 83.56 | 83.56 | target | 1.95 |
+| 2026-12-23 | LT_WTI | 0 | London | long | 36.2008 | 82.9 | 82.61 | 83 | 83 | target | 3.75 |
+| 2026-12-23 | LT_WTI | 0 | NY | short | 37.0064 | 81.04 | 81.45 | 80.87 | 80.87 | target | 6.28 |
+| 2026-12-23 | LT_BRENT | 0 | Original | short | 33.1748 | 90.4 | 90.55 | 90.37 | 90.37 | target | 1.09 |
+| 2026-12-23 | LT_BRENT | 0 | London | long | 33.4709 | 89.66 | 89.33 | 89.78 | 89.78 | target | 4.12 |
+| 2026-12-23 | LT_BRENT | 0 | NY | short | 34.087 | 87.98 | 88.35 | 87.84 | open | open |  |
+| 2026-12-22 | MNQ | 0 | Original | short | 1 | 2.8e+04 | 2.805e+04 | 2.797e+04 | 2.797e+04 | target | 50.75 |
 
 _Free data can be late and fills are idealised, so treat this as a rough test. Not financial advice._
