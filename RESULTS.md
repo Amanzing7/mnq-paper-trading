@@ -16,26 +16,26 @@ Each row is a separate fake $1,000 account. Same rules on every market; 0.5R tar
 | MCL | 2 range/ATR | 29 | 20 | -8.00 | 992.00 |  |
 | MGC | 0 none | 28 | 21 | 335.00 | 1,335.00 |  |
 | MGC | 2 range/ATR | 28 | 21 | 335.00 | 1,335.00 |  |
-| XYZ100 | 0 none | 159 | 104 | -157.20 | 842.80 | Original: short 2.723e+04, stop 2.728e+04, target 2.722e+04: closed (target) $0.95; London: short 2.723e+04, stop 2.724e+04, target 2.723e+04: closed (stop) $-2.29; NY: long 2.723e+04, stop 2.716e+04, target 2.726e+04: closed (time) $-2.40 |
-| XYZ100 | 2 range/ATR | 124 | 84 | -137.00 | 863.00 | Original: short 2.723e+04, stop 2.728e+04, target 2.722e+04: closed (target) $0.95; NY: long 2.723e+04, stop 2.716e+04, target 2.726e+04: closed (time) $-2.40 |
-| SP500 | 0 none | 159 | 89 | -228.48 | 771.52 | Original: long 7262, stop 7258, target 7262: closed (stop) $-2.98; London: short 7252, stop 7256, target 7253: closed (target) $-0.79; NY: long 7256, stop 7248, target 7258: closed (time) $-1.12 |
-| SP500 | 2 range/ATR | 115 | 71 | -178.34 | 821.66 | NY: long 7256, stop 7248, target 7258: closed (time) $-1.12 |
-| GOLD | 0 none | 159 | 25 | -1,038.47 | -38.47 | Original: short 3580, stop 3582, target 3581: closed (target) $-5.83; London: long 3582, stop 3581, target 3581: closed (stop) $-6.77; NY: long 3581, stop 3578, target 3581: closed (stop) $-8.53 |
+| XYZ100 | 0 none | 159 | 104 | -157.20 | 842.80 | no trade yet |
+| XYZ100 | 2 range/ATR | 124 | 84 | -137.00 | 863.00 | no trade yet |
+| SP500 | 0 none | 159 | 89 | -228.48 | 771.52 | no trade yet |
+| SP500 | 2 range/ATR | 115 | 71 | -178.34 | 821.66 | no trade yet |
+| GOLD | 0 none | 159 | 25 | -1,038.47 | -38.47 | no trade yet |
 | GOLD | 2 range/ATR | 140 | 19 | -966.64 | 33.36 | no trade yet |
-| WTIOIL | 0 none | 157 | 109 | -15.32 | 984.68 | Original: short 80.62, stop 80.67, target 80.61: closed (target) $-0.34; London: short 80.7, stop 80.74, target 80.7: closed (target) $-0.68; NY: long 80.45, stop 80.28, target 80.51: closed (target) $1.75 |
-| WTIOIL | 2 range/ATR | 130 | 93 | -25.34 | 974.66 | NY: long 80.45, stop 80.28, target 80.51: closed (target) $1.75 |
-| BRENTOIL | 0 none | 159 | 108 | -23.28 | 976.72 | Original: short 90.09, stop 90.13, target 90.1: closed (target) $-0.82; London: long 90.16, stop 90.11, target 90.16: closed (stop) $-2.84; NY: long 89.79, stop 89.58, target 89.88: closed (target) $2.22 |
-| BRENTOIL | 2 range/ATR | 131 | 97 | 52.06 | 1,052.06 | NY: long 89.79, stop 89.58, target 89.88: closed (target) $2.22 |
-| LT_US100 | 0 none | 159 | 104 | -127.75 | 872.25 | Original: short 2.723e+04, stop 2.728e+04, target 2.722e+04: closed (target) $1.14; London: short 2.722e+04, stop 2.724e+04, target 2.722e+04: closed (stop) $-2.90; NY: long 2.723e+04, stop 2.716e+04, target 2.725e+04: closed (time) $-2.24 |
-| LT_US100 | 2 range/ATR | 124 | 83 | -107.91 | 892.09 | Original: short 2.723e+04, stop 2.728e+04, target 2.722e+04: closed (target) $1.14; NY: long 2.723e+04, stop 2.716e+04, target 2.725e+04: closed (time) $-2.24 |
-| LT_US500 | 0 none | 159 | 83 | -217.15 | 782.85 | Original: long 7262, stop 7257, target 7261: closed (stop) $-2.87; London: short 7251, stop 7255, target 7253: closed (target) $-0.59; NY: long 7256, stop 7247, target 7257: closed (time) $-1.14 |
-| LT_US500 | 2 range/ATR | 114 | 68 | -201.80 | 798.20 | NY: long 7256, stop 7247, target 7257: closed (time) $-1.14 |
-| LT_XAU | 0 none | 159 | 96 | -242.15 | 757.85 | Original: long 3583, stop 3582, target 3582: closed (stop) $-2.11; London: long 3582, stop 3580, target 3582: closed (stop) $-2.60; NY: long 3582, stop 3579, target 3582: closed (time) $-2.29 |
+| WTIOIL | 0 none | 157 | 109 | -15.32 | 984.68 | no trade yet |
+| WTIOIL | 2 range/ATR | 130 | 93 | -25.34 | 974.66 | no trade yet |
+| BRENTOIL | 0 none | 159 | 108 | -23.28 | 976.72 | no trade yet |
+| BRENTOIL | 2 range/ATR | 131 | 97 | 52.06 | 1,052.06 | no trade yet |
+| LT_US100 | 0 none | 159 | 104 | -127.75 | 872.25 | no trade yet |
+| LT_US100 | 2 range/ATR | 124 | 83 | -107.91 | 892.09 | no trade yet |
+| LT_US500 | 0 none | 159 | 83 | -217.15 | 782.85 | no trade yet |
+| LT_US500 | 2 range/ATR | 114 | 68 | -201.80 | 798.20 | no trade yet |
+| LT_XAU | 0 none | 159 | 96 | -242.15 | 757.85 | no trade yet |
 | LT_XAU | 2 range/ATR | 138 | 87 | -233.65 | 766.35 | no trade yet |
-| LT_WTI | 0 none | 157 | 111 | 39.95 | 1,039.95 | Original: short 80.62, stop 80.69, target 80.62: closed (target) $-0.06; London: short 80.69, stop 80.75, target 80.7: closed (target) $-0.36; NY: long 80.44, stop 80.26, target 80.49: closed (target) $1.95 |
-| LT_WTI | 2 range/ATR | 129 | 94 | 26.61 | 1,026.61 | NY: long 80.44, stop 80.26, target 80.49: closed (target) $1.95 |
-| LT_BRENT | 0 none | 159 | 99 | -130.33 | 869.67 | Original: short 90.05, stop 90.09, target 90.07: closed (target) $-0.73; London: short 90.03, stop 90.09, target 90.05: closed (target) $-0.40; NY: long 89.77, stop 89.56, target 89.83: closed (target) $2.11 |
-| LT_BRENT | 2 range/ATR | 117 | 81 | -73.20 | 926.80 | NY: long 89.77, stop 89.56, target 89.83: closed (target) $2.11 |
+| LT_WTI | 0 none | 157 | 111 | 39.95 | 1,039.95 | no trade yet |
+| LT_WTI | 2 range/ATR | 129 | 94 | 26.61 | 1,026.61 | no trade yet |
+| LT_BRENT | 0 none | 159 | 99 | -130.33 | 869.67 | no trade yet |
+| LT_BRENT | 2 range/ATR | 117 | 81 | -73.20 | 926.80 | no trade yet |
 
 **Total P/L across all accounts: $-3,340.39**
 
